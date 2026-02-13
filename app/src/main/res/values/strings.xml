@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">BMI</string>
+    <string name="weight_kg">Enter you Weight in kg</string>
+    <string name="height_ft">Enter your height in ft</string>
+    <string name="height_in">Enter your height in Inch</string>
+    <string name="btn_cal">Calculate</string>
+</resources>
